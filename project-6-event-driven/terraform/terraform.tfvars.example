@@ -1,0 +1,10 @@
+aws_region           = "us-east-1"
+project_name         = "event-driven-app"
+environment          = "prod"
+s3_bucket_name       = "my-event-bucket-12345"
+lambda_runtime       = "python3.11"
+lambda_timeout       = 60
+lambda_memory_size   = 256
+dynamodb_table_name  = "event-logs"
+sqs_visibility_timeout = 300
+sqs_message_retention_period = 86400
